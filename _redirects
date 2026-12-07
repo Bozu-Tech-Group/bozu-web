@@ -7,4 +7,6 @@ https://bozu.pe/simulador/*  /simulador/:splat            200!
 https://bozu.pe/api/*        /api/:splat                  200!
 https://bozu.pe/privacidad   /pe/privacidad.html          200!
 https://bozu.pe/aviso-legal  /pe/aviso-legal.html         200!
+https://bozu.pe/favicon.ico  /favicon.ico                 200!
+https://bozu.pe/apple-touch-icon.png  /apple-touch-icon.png  200!
 https://bozu.pe/*            /pe/:splat                   200!
