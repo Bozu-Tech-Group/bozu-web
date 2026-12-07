@@ -51,7 +51,7 @@ body.locked { overflow: hidden; }
 .w { color: var(--text); }
 .g { color: var(--muted); }
 .lead { color: var(--muted); font-size: clamp(17px, 1.5vw, 21px); line-height: 1.6; max-width: 38em; }
-.kicker { color: var(--muted); font-size: 15px; letter-spacing: 0.02em; margin-bottom: 22px; }
+.kicker { color: var(--muted); font-size: 15px; font-weight: 400; letter-spacing: 0.02em; margin-bottom: 22px; }
 .fine { color: var(--dim); font-size: 14px; margin-top: 18px; }
 
 /* ---------- botones ---------- */
