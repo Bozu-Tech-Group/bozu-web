@@ -51,7 +51,7 @@ body.locked { overflow: hidden; }
 .w { color: var(--text); }
 .g { color: var(--muted); }
 .lead { color: var(--muted); font-size: clamp(17px, 1.5vw, 21px); line-height: 1.6; max-width: 38em; }
-.kicker { color: var(--muted); font-size: 15px; letter-spacing: 0.02em; margin-bottom: 22px; }
+.kicker { color: var(--muted); font-size: 15px; font-weight: 400; letter-spacing: 0.02em; margin-bottom: 22px; }
 .fine { color: var(--dim); font-size: 14px; margin-top: 18px; }
 
 /* ---------- botones ---------- */
@@ -110,8 +110,9 @@ body.locked { overflow: hidden; }
 @keyframes drift { from { background-position: 0 0, 0 0; } to { background-position: 0 0, 240px 0; } }
 
 /* ---------- hero ---------- */
-.hero { position: relative; min-height: 100svh; display: grid; grid-template-columns: 1.35fr 0.65fr; align-items: center; gap: 40px; padding: 140px var(--pad) 80px; }
+.hero { position: relative; min-height: 100svh; display: grid; grid-template-columns: 1.35fr 0.65fr; align-items: center; gap: 40px; padding: 104px var(--pad) 64px; }
 .hero-copy { position: relative; z-index: 2; }
+@media (min-width: 961px) { .hero-copy { margin-top: -7vh; } }
 .hero-copy .lead { margin-top: 28px; }
 .soon { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text); background: rgba(212, 255, 58, 0.08); border: 1px solid rgba(212, 255, 58, 0.35); border-radius: 999px; padding: 7px 16px 7px 12px; margin-bottom: 22px; }
 @media (max-width: 480px) { .soon { font-size: 12.5px; white-space: nowrap; padding: 6px 12px 6px 10px; gap: 8px; } }

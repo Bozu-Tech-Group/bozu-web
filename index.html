@@ -11,8 +11,49 @@
 <meta property="og:url" content="https://bozu.es/">
 <link rel="canonical" href="https://bozu.es/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="bozu">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bozu.es/#website",
+      "url": "https://bozu.es/",
+      "name": "bozu",
+      "alternateName": ["bozu app", "bozu.es"],
+      "inLanguage": "es",
+      "publisher": { "@id": "https://bozu.es/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bozu.es/#organization",
+      "name": "bozu",
+      "url": "https://bozu.es/",
+      "logo": "https://bozu.es/assets/bozu-logo-512.png",
+      "description": "Pedidos desde la mesa y la pista, RRPP, listas y puerta para discotecas.",
+      "sameAs": ["https://get.bozu.app/", "https://bozu.app/", "https://partners.bozu.app/"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://get.bozu.app/#app",
+      "name": "bozu",
+      "url": "https://get.bozu.app/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "iOS, Android, Web",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "publisher": { "@id": "https://bozu.es/#organization" }
+    }
+  ]
+}
+</script>
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -87,15 +128,15 @@
   <div class="curtains" aria-hidden="true"></div>
   <div class="hero-copy">
     <p class="soon"><i></i>Muy pronto en el App Store</p>
-    <p class="kicker">Para discotecas y clubs</p>
-    <h1 class="h-display">
+    <h1 class="kicker">App para pedir copas desde el móvil en discotecas y clubs</h1>
+    <h2 class="h-display">
       <span class="w">Cada noche, tu barra</span>
       <span class="g">decide cuánto facturas.</span>
-    </h1>
+    </h2>
     <p class="lead">bozu convierte cada mesa y cada rincón de la pista en un punto de venta. Tus clientes piden y pagan desde el móvil; tu barra solo prepara.</p>
     <div class="ctas">
       <a class="pill pill-light js-agenda" href="#demo">Pide tu demo gratis <span class="arr" aria-hidden="true">↗</span></a>
-      <a class="pill pill-ghost" href="#club">Mira cómo cambia tu noche</a>
+      <a class="pill pill-ghost" href="#club">Así sería en tu discoteca</a>
     </div>
   </div>
   <div class="hero-stage" aria-hidden="true">
@@ -570,6 +611,7 @@
       <a href="#beneficios">Beneficios</a>
       <a href="#tap">bozu Tap</a>
       <a href="#datos">Dashboard</a>
+      <a href="https://get.bozu.app/">Descargar la app de bozu</a>
     </nav>
     <nav class="foot-col" aria-label="Ayuda">
       <p class="foot-h">Ayuda</p>
