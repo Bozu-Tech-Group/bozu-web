@@ -12,7 +12,10 @@
 <meta property="og:url" content="https://bozu.es/simulador/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -456,7 +459,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
 <!-- ============ cuestionario ============ -->
 <section class="intro" id="intro" hidden>
   <div class="intro-top gutter">
-    <a class="logo" href="../" aria-label="bozu, volver a la portada">bozu<span class="dot"></span></a>
+    <a class="logo" href="../" aria-label="bozu, volver a la portada">bozu</a>
     <span class="tag">Simulador de noche</span>
     <button class="skip" id="skip" type="button">Saltar y ver un ejemplo</button>
   </div>
@@ -466,7 +469,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
 <section class="loading gutter" id="loading" hidden>
   <div class="step">
     <p class="label" id="loadLabel">Tu local</p>
-    <h1 class="h-display"><span class="w">Simulando tu noche.</span><span class="g">Persona a persona, 20 veces.</span></h1>
+    <h2 class="h-display"><span class="w">Simulando tu noche.</span><span class="g">Persona a persona, 20 veces.</span></h2>
     <div class="load-bar"><i id="loadBar"></i></div>
     <ul class="load-lines" id="loadLines"></ul>
   </div>
@@ -476,7 +479,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
 <div class="app" id="app" hidden>
   <aside class="side">
     <div class="brand">
-      <a class="logo" href="../" aria-label="bozu, volver a la portada">bozu<span class="dot"></span></a>
+      <a class="logo" href="../" aria-label="bozu, volver a la portada">bozu</a>
       <span class="tag">Simulador de noche</span>
     </div>
     <span class="status mobile-status" id="statusM"><span class="pulse"></span><span class="st">Listo</span></span>
@@ -499,7 +502,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
     <section class="view" id="view-resumen" data-view="resumen">
       <div class="view-head">
         <p class="label" id="resLabel">Resumen</p>
-        <h1 class="h-display"><span class="w" id="h1a">Calculando la noche.</span><span class="g" id="h1b">&nbsp;</span></h1>
+        <h2 class="h-display"><span class="w" id="h1a">Calculando la noche.</span><span class="g" id="h1b">&nbsp;</span></h2>
         <p class="lead" id="lead">&nbsp;</p>
         <p class="fine">Estimación orientativa con tus respuestas. No es una promesa de resultados.</p>
       </div>
@@ -603,7 +606,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
     <section class="view" id="view-estadisticas" data-view="estadisticas" hidden>
       <div class="view-head">
         <p class="label">Estadísticas de tu noche</p>
-        <h1 class="h-display"><span class="w">Sin bozu, tu noche es una caja.</span><span class="g">Con bozu, sabes quién, qué y cuándo.</span></h1>
+        <h2 class="h-display"><span class="w">Sin bozu, tu noche es una caja.</span><span class="g">Con bozu, sabes quién, qué y cuándo.</span></h2>
       </div>
       <div class="switch2" role="group" aria-label="Qué noche ver">
         <button class="sbtn" id="sNormal" type="button" aria-disabled="true">
@@ -622,7 +625,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
 
       <div class="panel dim-while-busy">
         <div class="panel-bar">
-          <span class="logo" style="font-size:18px" aria-hidden="true">bozu<span class="dot"></span></span>
+          <span class="logo" style="font-size:18px" aria-hidden="true">bozu</span>
           <span class="ttl">Panel del club <span id="panelVenue">· Tu local</span></span>
           <span class="live-pill"><i></i>Noche simulada</span>
         </div>
@@ -715,7 +718,7 @@ select { width: 100%; font: 500 14px var(--font); color: var(--text); background
     <section class="view" id="view-supuestos" data-view="supuestos" hidden>
       <div class="view-head">
         <p class="label">Supuestos</p>
-        <h1 class="h-display"><span class="w">Afina tu noche.</span><span class="g">Cada cambio se simula al momento.</span></h1>
+        <h2 class="h-display"><span class="w">Afina tu noche.</span><span class="g">Cada cambio se simula al momento.</span></h2>
       </div>
       <div class="sum-strip">
         <div><div class="t">Con bozu facturas</div><div class="v" id="sumV">—</div></div>
@@ -1338,8 +1341,8 @@ if (typeof self !== 'undefined' && typeof window === 'undefined' && typeof modul
   function renderStep(dir) {
     if (qi < 0) {
       stepHost.innerHTML = '<div class="step welcome' + (dir ? ' ' + dir : '') + '">' +
-        '<p class="label">Para dueños y gerentes de discotecas</p>' +
-        '<h1 class="h-display"><span class="w">Cuéntanos cómo es tu noche.</span><span class="g">Te enseñamos cuánto facturarías con bozu.</span></h1>' +
+        '<h1 class="label">Simulador de facturación para discotecas</h1>' +
+        '<h2 class="h-display"><span class="w">Cuéntanos cómo es tu noche.</span><span class="g">Te enseñamos cuánto facturarías con bozu.</span></h2>' +
         '<p class="lead">Son ' + QUESTIONS.length + ' preguntas rápidas sobre tu local. Con tus respuestas simulamos una noche entera, persona a persona: una vez con tu barra de siempre y otra con bozu.</p>' +
         '<div class="welcome-list"><div><b>2 minutos</b><span>Casi todo se responde con un toque. Sin registro.</span></div><div><b>Tu noche, en directo</b><span>Colas, rondas, gente que se rinde y temazos.</span></div><div><b>Tus estadísticas</b><span>Lo que verías en tu panel de bozu.</span></div></div>' +
         '<div class="q-nav"><button class="pill pill-lime" id="qStart" type="button">Empezar ↗</button><button class="pill" id="qExample" type="button">Ver un ejemplo</button></div>' +
@@ -1350,7 +1353,7 @@ if (typeof self !== 'undefined' && typeof window === 'undefined' && typeof modul
     }
     if (qi >= QUESTIONS.length) {
       stepHost.innerHTML = '<div class="step review' + (dir ? ' ' + dir : '') + '" style="max-width:980px">' + segsHtml(qi) +
-        '<h1 class="h-display"><span class="w">Esta es tu noche.</span><span class="g">Revísala y la simulamos.</span></h1>' +
+        '<h2 class="h-display"><span class="w">Esta es tu noche.</span><span class="g">Revísala y la simulamos.</span></h2>' +
         '<div class="review-grid">' + QUESTIONS.map(function (Q, i) { return '<button type="button" data-jump="' + i + '"><span>' + esc(Q.sum) + '<em>Cambiar</em></span><b>' + esc(qVal(Q)) + '</b></button>'; }).join('') + '</div>' +
         navHtml('Simular mi noche ↗') + '</div>';
       bindJumps();
@@ -1361,7 +1364,7 @@ if (typeof self !== 'undefined' && typeof window === 'undefined' && typeof modul
     var Q = QUESTIONS[qi];
     var h = '<div class="quiz"><div class="step' + (dir ? ' ' + dir : '') + '">' + segsHtml(qi) +
       '<p class="q-kicker">Pregunta ' + (qi + 1) + ' de ' + QUESTIONS.length + ' · ' + esc(SECS[Q.sec]) + '</p>' +
-      '<h1 class="q-title">' + esc(Q.q) + '</h1>' + (Q.help ? '<p class="q-help">' + esc(Q.help) + '</p>' : '');
+      '<h2 class="q-title">' + esc(Q.q) + '</h2>' + (Q.help ? '<p class="q-help">' + esc(Q.help) + '</p>' : '');
     if (Q.type === 'text') h += '<input class="q-input" id="qText" type="text" autocomplete="off" maxlength="40" placeholder="' + esc(Q.ph) + '" value="' + esc(venueDraft) + '" aria-label="Nombre de tu local">';
     if (Q.type === 'chips') h += optsHtml(Q.k, Q.opts);
     if (Q.type === 'multi') Q.groups.forEach(function (g) { h += '<div class="q-group"><div class="t">' + esc(g.l) + '</div>' + chipsHtml(g.k, g.opts) + '</div>'; });
