@@ -1,0 +1,10 @@
+# bozu.pe: la versión para Perú vive en la carpeta pe/. Cuando el dominio esté comprado y añadido en Netlify
+# (Domain management › Add domain alias: bozu.pe y www.bozu.pe), estas reglas hacen que bozu.pe muestre pe/
+# y que los recursos compartidos (fotos, vídeo, tipografía, simulador, asistente) salgan de la raíz.
+https://www.bozu.pe/*        https://bozu.pe/:splat       301!
+https://bozu.pe/assets/*     /assets/:splat               200!
+https://bozu.pe/simulador/*  /simulador/:splat            200!
+https://bozu.pe/api/*        /api/:splat                  200!
+https://bozu.pe/privacidad   /pe/privacidad.html          200!
+https://bozu.pe/aviso-legal  /pe/aviso-legal.html         200!
+https://bozu.pe/*            /pe/:splat                   200!

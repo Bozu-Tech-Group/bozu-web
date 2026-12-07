@@ -15,7 +15,10 @@ const BOZU_CONTACT = {
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
   const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
   const lerp = (a, b, t) => a + (b - a) * t;
-  const fmt = (n, d = 0) => n.toLocaleString("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
+  // Moneda de la página: euros en bozu.es, soles en bozu.pe (<html data-cur="PEN">)
+  const PEN = document.documentElement.dataset.cur === "PEN";
+  const fmt = (n, d = 0) => n.toLocaleString(PEN ? "es-PE" : "es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const money = (s) => (PEN ? "S/ " + s : s + " €");
 
   /* ---------- contacto ---------- */
   const mail = `mailto:${BOZU_CONTACT.email}?subject=${encodeURIComponent(BOZU_CONTACT.asunto)}`;
@@ -387,13 +390,13 @@ const BOZU_CONTACT = {
   const inputs = ["r-cli", "r-pre", "r-pct", "r-noc"].map(R);
   let shown = 0, target = 0, animId = null;
   function paint(v) {
-    R("calcMonth").textContent = fmt(Math.round(v)) + " €";
-    R("calcYear").textContent = fmt(Math.round(v * 12)) + " €";
+    R("calcMonth").textContent = money(fmt(Math.round(v)));
+    R("calcYear").textContent = money(fmt(Math.round(v * 12)));
   }
   function calc() {
     const [cli, pre, pct, noc] = inputs.map((i) => +i.value);
     inputs.forEach((i) => i.style.setProperty("--p", ((i.value - i.min) / (i.max - i.min) * 100) + "%"));
-    R("o-cli").textContent = fmt(cli); R("o-pre").textContent = pre + " €"; R("o-pct").textContent = pct + " %"; R("o-noc").textContent = noc;
+    R("o-cli").textContent = fmt(cli); R("o-pre").textContent = money(pre); R("o-pct").textContent = pct + " %"; R("o-noc").textContent = noc;
     target = cli * (pct / 100) * pre * noc;
     if (reduce) { shown = target; paint(shown); return; }
     cancelAnimationFrame(animId);
@@ -417,11 +420,11 @@ const BOZU_CONTACT = {
   }
   function countUp(root) {
     root.querySelectorAll("[data-count]").forEach((el) => {
-      const end = +el.dataset.count, dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || "";
+      const end = +el.dataset.count, dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || "", pre = el.dataset.prefix || "";
       const t0 = performance.now(), dur = reduce ? 0 : 1600;
       const tick = (now) => {
         const k = dur ? smooth((now - t0) / dur) : 1;
-        el.textContent = fmt(end * k, dec) + suf;
+        el.textContent = pre + fmt(end * k, dec) + suf;
         if (k < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);

@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="es-PE" data-cur="PEN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>bozu · Pedidos desde la mesa y la pista para discotecas</title>
+<meta name="description" content="bozu convierte cada mesa y cada rincón de la pista en un punto de venta. Tus clientes piden y pagan desde el celular, tus RRPP gestionan sus listas y la puerta escanea las entradas. Demo gratuita para discotecas.">
+<meta property="og:title" content="bozu · Menos barra, más tragos.">
+<meta property="og:description" content="Pedidos desde el celular, RRPP, listas y puerta en una sola app. Más ventas por hora, menos colas y todos los datos de tu noche. Demo gratuita para discotecas.">
+<meta property="og:image" content="https://bozu.pe/assets/og.jpg">
+<meta property="og:url" content="https://bozu.pe/">
+<meta property="og:locale" content="es_PE">
+<link rel="canonical" href="https://bozu.pe/">
+<link rel="alternate" hreflang="es-PE" href="https://bozu.pe/">
+<link rel="alternate" hreflang="es-ES" href="https://bozu.es/">
+<link rel="alternate" hreflang="x-default" href="https://bozu.es/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<!-- Definiciones compartidas para el cristal de rayos X -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2110"/><stop offset=".55" stop-color="#050505"/><stop offset="1" stop-color="#11150a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaffae"/><stop offset=".6" stop-color="#b9e04a" stop-opacity=".45"/><stop offset="1" stop-color="#deff80" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="rimw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e8eee4" stop-opacity=".35"/><stop offset="1" stop-color="#e8eee4" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4ff3a"/><stop offset="1" stop-color="#6e9614"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="bozu, inicio">bozu</a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#rrpp">RRPP y puerta</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#datos">Dashboard</a>
+    <a href="/simulador/">Simulador</a>
+    <a href="#faq">Preguntas</a>
+  </nav>
+  <div class="nav-right">
+    <a class="pill pill-ghost nav-cta js-agenda" href="#demo">Agenda una demo <span class="arr" aria-hidden="true">↗</span></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+  </div>
+  <span class="nav-progress" aria-hidden="true"><i id="navProgress"></i></span>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú">
+    <ol class="menu-links">
+      <li><a href="#como-funciona"><em>01</em>Cómo funciona</a></li>
+      <li><a href="#rrpp"><em>02</em>RRPP, listas y puerta</a></li>
+      <li><a href="#beneficios"><em>03</em>Beneficios</a></li>
+      <li><a href="#calculadora"><em>04</em>Calculadora</a></li>
+      <li><a href="#tap"><em>05</em>bozu Tap</a></li>
+      <li><a href="#datos"><em>06</em>Dashboard</a></li>
+      <li><a href="#video"><em>07</em>Vídeo</a></li>
+      <li><a href="#faq"><em>08</em>Preguntas frecuentes</a></li>
+      <li><a href="/simulador/"><em>09</em>Simular una noche en mi discoteca</a></li>
+    </ol>
+  </nav>
+  <div class="menu-ctas">
+    <a class="pill pill-light js-agenda" href="#demo">Agenda una demo <span class="arr" aria-hidden="true">↗</span></a>
+    <button class="pill pill-ghost" type="button" data-open-chat>Pregunta al asistente</button>
+    <a class="menu-wa js-wa" href="#">Escríbenos por WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="curtains" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="soon"><i></i>Muy pronto en el App Store</p>
+    <p class="kicker">Para discotecas y clubs</p>
+    <h1 class="h-display">
+      <span class="w">Cada noche, tu barra</span>
+      <span class="g">decide cuánto facturas.</span>
+    </h1>
+    <p class="lead">bozu convierte cada mesa y cada rincón de la pista en un punto de venta. Tus clientes piden y pagan desde el celular; tu barra solo prepara.</p>
+    <div class="ctas">
+      <a class="pill pill-light js-agenda" href="#demo">Pide tu demo gratis <span class="arr" aria-hidden="true">↗</span></a>
+      <a class="pill pill-ghost" href="#club">Mira cómo cambia tu noche</a>
+    </div>
+  </div>
+  <div class="hero-stage" aria-hidden="true">
+    <div class="holo" id="holo">
+      <div class="beam"></div>
+      <div class="phone-top"><div class="scr"><span></span><span></span><b></b></div></div>
+      <div class="holo-card">
+        <div class="ui-top"><span class="ui-logo">bozu</span><span class="ui-chip">Mesa 7</span></div>
+        <p class="ap-h1 hero-h">Tu ronda.<span>Paga y olvídate.</span></p>
+        <p class="ap-row"><span class="ap-mini" data-mini="pink"></span><span>Pisco Quebranta + Ginger Ale</span></p>
+        <p class="ap-row"><span class="ap-mini" data-mini="cola"></span><span>Cartavio + Coca-Cola</span></p>
+        <p class="ap-row"><span class="ap-mini" data-mini="beer"></span><span>Cusqueña</span></p>
+        <button class="ui-btn" id="heroBtn" type="button" tabindex="-1">Pagar la ronda</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESCENA: LA NOCHE VISTA DESDE ARRIBA ============ -->
+<section class="club" id="club" aria-label="Tu noche vista desde arriba, antes y después de bozu">
+  <div class="club-sticky">
+    <canvas id="clubCanvas" aria-hidden="true"></canvas>
+    <div class="club-captions">
+      <div class="cap" data-i="0"><h2>Así está tu barra a las 02:00.</h2><p>Cola, pedidos a gritos y cobros lentos. Tu equipo cobra en lugar de servir.</p></div>
+      <div class="cap" data-i="1"><h2>La cola es dinero que se va por la puerta.</h2><p>Quien espera demasiado deja de pedir. Y la segunda ronda nunca llega.</p></div>
+      <div class="cap" data-i="2"><h2>Con bozu, piden desde donde están.</h2><p>Mesas y pista mandan sus pedidos, ya pagados, directamente a la barra.</p></div>
+      <div class="cap" data-i="3"><h2>La barra solo prepara. La pista nunca se vacía.</h2><p>El mozo sirve en mesa y el resto recoge cuando le avisa el celular.</p></div>
+    </div>
+    <div class="club-progress" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<!-- ============ MENOS BARRA, MÁS TRAGOS. ============ -->
+<section class="tdp" id="tdp" aria-label="Menos barra, más tragos.">
+  <div class="tdp-sticky">
+    <p class="tdp-words"><span data-k="0">Menos barra,</span> <span data-k="1" class="lime">más tragos.</span></p>
+    <p class="tdp-sub">Pedir un trago es un gesto. Tan rápido que se pide más.</p>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section class="how" id="como-funciona">
+  <div class="how-head">
+    <h2 class="h-section"><span class="w">Tres pasos.</span> <span class="g">Cero colas.</span></h2>
+  </div>
+  <div class="how-grid">
+    <ol class="how-steps">
+      <li class="step" data-step="0">
+        <span class="step-n">1</span>
+        <h3>Pide y paga</h3>
+        <p>Desde la app de bozu o escaneando el QR de su mesa, tu cliente elige por categorías, monta su ronda y paga sin moverse. El importe queda reservado y solo se cobra cuando la barra empieza a prepararlo.</p>
+      </li>
+      <li class="step" data-step="1">
+        <span class="step-n">2</span>
+        <h3>La barra prepara</h3>
+        <p>El pedido llega escrito, pagado y asignado a su barra, con una etiqueta impresa por trago. Si la barra se satura, el cliente ve el tiempo estimado antes de pedir.</p>
+      </li>
+      <li class="step" data-step="2">
+        <span class="step-n">3</span>
+        <h3>Recoge con su QR</h3>
+        <p>Cuando está listo, el celular vibra y aparece su QR. El mozo lo escanea, entrega y el pedido queda cerrado. En mesa, se lo llevan directamente.</p>
+      </li>
+    </ol>
+    <div class="how-phone" aria-hidden="true">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen s0 ap">
+          <div class="ap-top"><span class="ap-club">Sala Neón <i>▾</i></span><span class="ap-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4L6 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="ap-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1.2-3.6 4-5.2 7-5.2s5.8 1.6 7 5.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></div>
+          <div class="ap-glass" data-glass="order" aria-hidden="true"></div>
+          <p class="ap-name"><span class="n0">Créala</span><span class="n1">Pisco Quebranta</span><span class="n2">Pisco Quebranta + Ginger Ale</span></p>
+          <div class="ap-dash"><i></i><i></i><i></i><i></i></div>
+          <p class="ap-q">¿Con qué lo mezclas?</p>
+          <div class="ap-opts"><span>Coca-Cola</span><span class="pick">Tónica</span><span>Sprite</span><span>Ginger Ale</span></div>
+          <div class="ap-cta">Añadir a la ronda</div>
+        </div>
+        <div class="screen s1 ap">
+          <div class="ap-top"><span class="ap-logo">bozu</span><span class="ap-pill">Barra Principal ▾</span></div>
+          <div class="ap-sat"><div class="ap-meter"><i></i></div><p><b>Saturación tranquila</b><small>Automático</small></p></div>
+          <p class="ap-sec">Nuevos</p>
+          <div class="ap-ticket">
+            <div class="ap-th"><b>@lucia.m</b><span class="ap-paid">Pagado</span></div>
+            <p class="ap-tl"><span class="ap-mini" data-mini="pink"></span>Pisco Quebranta + Ginger Ale</p>
+            <div class="ap-tb"><span class="t0">Empezar · 1 etiqueta</span><span class="t1">Preparando…</span></div>
+          </div>
+          <p class="ap-sec dim">Esperando recogida</p>
+          <div class="ap-empty">Nada por aquí</div>
+        </div>
+        <div class="screen s2 ap">
+          <div class="ap-head"><span class="ap-back">‹</span><span><b>Tu pedido</b><small>Sala Neón · Barra Principal</small></span></div>
+          <div class="ap-panel">
+            <p class="ap-h2">¡Listo!</p>
+            <p class="ap-sub">Recógelo en Barra Principal y enseña este QR</p>
+            <div class="qr-card"><svg class="qr" data-seed="52" aria-hidden="true"></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RRPP, LISTAS Y PUERTA ============ -->
+<section class="how rrpp" id="rrpp">
+  <div class="how-head">
+    <p class="badge">Nuevo</p>
+    <h2 class="h-section"><span class="w">RRPP, listas y puerta.</span> <span class="g">En la misma app.</span></h2>
+    <p class="lead">Tus relaciones públicas llenan la sala, la puerta deja pasar a quien toca y la barra sabe qué tragos van de cortesía. Sin papeles, sin capturas de pantalla y sin discusiones.</p>
+  </div>
+  <div class="how-grid flip">
+    <ol class="how-steps">
+      <li class="step" data-step="0">
+        <span class="step-n">1</span>
+        <h3>El RRPP crea su lista</h3>
+        <p>Desde su panel en la app ve su noche, sus tragos, sus condiciones y lo que lleva ganado. Crea listas gratis, reducidas, con consumición o VIP, con el máximo de invitados y la hora límite que tú marques.</p>
+      </li>
+      <li class="step" data-step="1">
+        <span class="step-n">2</span>
+        <h3>Invita por @usuario</h3>
+        <p>Sus invitados aceptan en la app o desde el correo y reciben su entrada con QR. El RRPP ve en directo quién ha confirmado y quién ha entrado.</p>
+      </li>
+      <li class="step" data-step="2">
+        <span class="step-n">3</span>
+        <h3>La puerta escanea</h3>
+        <p>Con un celular en la puerta: entradas de lista, edad mínima y fichaje de los RRPP con su credencial, que cambia cada 15 segundos para que una captura no sirva. ¿Se le ha apagado el celular? Se le busca por su @usuario.</p>
+      </li>
+      <li class="step" data-step="3">
+        <span class="step-n">4</span>
+        <h3>La invitación llega a la barra</h3>
+        <p>Si su lista incluye consumición, el trago se carga al ingresar. Al pedir, la usa con un toque y la barra la recibe marcada como invitación. Adiós a los tickets de papel.</p>
+      </li>
+    </ol>
+    <div class="how-phone" aria-hidden="true">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen r0">
+          <div class="ui-top"><span class="rp-club">Sala Neón <i>▾</i></span><span class="ui-chip">RRPP</span></div>
+          <div class="rp-night">
+            <small>Tu próxima noche</small>
+            <b>Sábado 17 oct</b>
+            <div class="rp-two"><span><small>Llegada</small>00:00</span><span><small>Listas hasta</small>01:30</span></div>
+          </div>
+          <div class="rp-btns"><span class="on">Mi credencial</span><span>+ Crear lista</span></div>
+          <div class="rp-stats"><span><b>14</b><small>Apuntados</small></span><span><b>3</b><small>Dentro</small></span><span><b>11</b><small>Libres</small></span><span><b class="lime">S/ 112</b><small>Ganado</small></span></div>
+          <div class="rp-list"><div class="rp-lh"><b>Lista de Marcos</b><span>14/25</span></div><div class="rp-bar"><i></i></div><small>Con consumición · 9 confirmados</small></div>
+        </div>
+        <div class="screen r1">
+          <div class="ui-top"><span class="ui-logo">bozu</span><span class="ui-chip">Con consumición</span></div>
+          <p class="ui-title">Lista de Marcos</p>
+          <div class="rp-invite"><span class="typed">@alex.g</span><b>Invitar</b></div>
+          <ul class="guests">
+            <li class="g-new"><i>A</i><span>@alex.g</span><em>Invitado</em></li>
+            <li><i>L</i><span>@lucia.m</span><em class="ok">Confirmado</em></li>
+            <li><i>N</i><span>@nerea.v</span><em class="flip"><span>Pendiente</span><span class="ok">Confirmado</span></em></li>
+            <li><i>P</i><span>@pablo_r</span><em class="ok">Dentro</em></li>
+          </ul>
+          <div class="mini-ticket"><span class="mt-qr"><svg class="qr" data-seed="31" aria-hidden="true"></svg></span><span class="ui-t"><b>Entrada de @alex.g</b><small>Lista de Marcos · hasta 01:30</small></span></div>
+        </div>
+        <div class="screen r2">
+          <div class="ui-top"><span class="ui-logo">bozu</span><span class="ui-chip live-chip"><i></i>Puerta</span></div>
+          <div class="scan"><svg class="qr" data-seed="7" aria-hidden="true"></svg><span class="frame"></span><span class="laser"></span></div>
+          <div class="verdict">
+            <span class="ok-ic">✓</span>
+            <b>Puede entrar</b>
+            <small>@lucia.m · Lista de Marcos</small>
+            <div class="v-tags"><span>+18 ✓</span><span>Con consumición</span><span class="lime">1 trago cargado</span></div>
+          </div>
+        </div>
+        <div class="screen r3 ap">
+          <div class="ap-head"><span class="ap-back">‹</span><span><small class="ap-keep">Seguir pidiendo</small></span></div>
+          <p class="ap-h1">Tu ronda.<span>Paga y olvídate.</span></p>
+          <span class="ap-chip"><i></i>Sala Neón · Barra Principal</span>
+          <p class="ap-row"><span class="ap-mini" data-mini="pink"></span><span>Pisco Quebranta + Ginger Ale</span></p>
+          <div class="ap-sheet">
+            <div class="ap-inv"><span class="ap-inv-t">Usar mis invitaciones</span><em>1</em><span class="toggle"><i></i></span></div>
+            <p class="ap-total"><span>Total</span><b class="price"><s>Pagar</s><span>Invitación</span></b></p>
+            <div class="ap-cta"><span class="price"><s>Pagar la ronda</s><span>Pedir con invitación</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO RRPP ============ -->
+<section class="team" id="equipo">
+  <div class="team-copy">
+    <h2 class="h-section"><span class="w">Tu equipo de RRPP,</span> <span class="g">con números.</span></h2>
+    <p class="lead">Sabes quién llena la sala de verdad, quién llega a su hora y cuánto te cuesta cada invitación. Todo sale solo de lo que pasa en la puerta y en la barra.</p>
+    <ul class="checks">
+      <li><b>Puntualidad y ausencias.</b> Cada RRPP ficha con su credencial al llegar y al irse.</li>
+      <li><b>Apuntados frente a entrados.</b> La lista dice cuántos venían; la puerta, cuántos vinieron.</li>
+      <li><b>Lo que gastan sus invitados.</b> Y lo que te cuestan los tragos de cortesía.</li>
+      <li><b>Condiciones, pagos y reservados.</b> Plantillas por RRPP, jefes de equipo y lo pendiente de pagar.</li>
+      <li><b>Alta en segundos.</b> Invitas por @usuario y suspendes con un toque.</li>
+    </ul>
+  </div>
+  <div class="dash team-dash" id="teamDash" aria-label="Ejemplo del panel de equipo RRPP de bozu con datos ilustrativos">
+    <div class="d-top"><b>Equipo RRPP</b><span class="seg"><span>Esta noche</span><span class="on">Últimos 30 días</span></span></div>
+    <div class="kpis">
+      <div class="kpi"><span>Apuntados</span><b data-count="481">0</b></div>
+      <div class="kpi"><span>Han entrado</span><b class="lime" data-count="380">0</b></div>
+      <div class="kpi"><span>Gasto de sus invitados</span><b data-count="17228" data-prefix="S/ " data-suffix="">S/ 0</b></div>
+      <div class="kpi"><span>Coste de invitaciones</span><b data-count="1720" data-prefix="S/ " data-suffix="">S/ 0</b></div>
+    </div>
+    <div class="tbl" role="table" aria-label="Rendimiento por RRPP">
+      <div class="tr th" role="row"><span role="columnheader">RRPP</span><span role="columnheader">A su hora</span><span role="columnheader">Apuntados → entrados</span><span role="columnheader">Gasto invitados</span><span role="columnheader">Ganado</span></div>
+      <div class="tr" role="row"><span role="cell"><b>Marcos Gil</b><small>@marcos.gil · jefe</small></span><span role="cell">8/8</span><span role="cell" class="flow"><em>120 → 103</em><i style="--w:.86"></i></span><span role="cell">S/ 5,080</span><span role="cell" class="lime">S/ 1,360</span></div>
+      <div class="tr" role="row"><span role="cell"><b>Julia Serrano</b><small>@juliaserrano</small></span><span role="cell">6/7</span><span role="cell" class="flow"><em>128 → 104</em><i style="--w:.81"></i></span><span role="cell">S/ 3,716</span><span role="cell" class="lime">S/ 1,012</span></div>
+      <div class="tr" role="row"><span role="cell"><b>Vega Torres</b><small>@vegatorres</small></span><span role="cell">5/7</span><span role="cell" class="flow"><em>111 → 91</em><i style="--w:.82"></i></span><span role="cell">S/ 3,388</span><span role="cell" class="lime">S/ 848</span></div>
+      <div class="tr" role="row"><span role="cell"><b>Hugo Peña</b><small>@hugo.pena</small></span><span role="cell" class="warn">3/6</span><span role="cell" class="flow"><em>122 → 82</em><i style="--w:.67"></i></span><span role="cell">S/ 5,044</span><span role="cell" class="lime">S/ 820</span></div>
+    </div>
+    <p class="d-note">Datos ilustrativos</p>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section class="benefits" id="beneficios">
+  <div class="ben-head">
+    <h2 class="h-section"><span class="w">Dieciséis razones.</span> <span class="g">Una sola noche mejor.</span></h2>
+    <p class="lead">Ordenadas por lo que más le importa a un dueño: primero lo que factura, después lo que le quita dolores de cabeza.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Tipos de beneficio">
+    <button role="tab" aria-selected="true" aria-controls="p-sell" id="t-sell" data-tab="sell">Vendes más</button>
+    <button role="tab" aria-selected="false" aria-controls="p-ops" id="t-ops" data-tab="ops" tabindex="-1">Operas mejor</button>
+    <button role="tab" aria-selected="false" aria-controls="p-data" id="t-data" data-tab="data" tabindex="-1">Decides con datos</button>
+    <button role="tab" aria-selected="false" aria-controls="p-exp" id="t-exp" data-tab="exp" tabindex="-1">Tu cliente lo nota</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-sell" aria-labelledby="t-sell">
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="86" r="52" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.4" filter="url(#glow)"/><rect x="70" y="20" width="20" height="12" rx="4" fill="none" stroke="#e8eee4" stroke-width="2"/><circle class="a-sweep" cx="80" cy="86" r="40" fill="none" stroke="#d4ff3a" stroke-width="6" stroke-linecap="round" filter="url(#glow)"/><circle cx="80" cy="86" r="6" fill="#d4ff3a"/><line class="a-hand" x1="80" y1="86" x2="80" y2="58" stroke="#f4f4f2" stroke-width="3" stroke-linecap="round"/></svg>
+      <div><h3>Más ventas por hora</h3><p>El pedido y el pago pasan del mostrador al celular. La barra solo prepara y entrega, así que despacha más en el mismo tiempo.</p><p class="ex">A las 02:00 tus mozos sirven mientras el cobro ya está hecho: nadie espera cambio ni datáfono.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><g><clipPath id="cg1"><path d="M22 52h34l-4 64H26z"/></clipPath><rect class="a-fill f1" x="20" y="52" width="40" height="66" fill="url(#liquid)" clip-path="url(#cg1)"/><path d="M22 52h34l-4 64H26z" fill="none" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/></g><g><clipPath id="cg2"><path d="M63 52h34l-4 64H67z"/></clipPath><rect class="a-fill f2" x="61" y="52" width="40" height="66" fill="url(#liquid)" clip-path="url(#cg2)"/><path d="M63 52h34l-4 64H67z" fill="none" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/></g><g><clipPath id="cg3"><path d="M104 52h34l-4 64h-26z"/></clipPath><rect class="a-fill f3" x="102" y="52" width="40" height="66" fill="url(#liquid)" clip-path="url(#cg3)"/><path d="M104 52h34l-4 64h-26z" fill="none" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/></g></svg>
+      <div><h3>Más consumiciones por cliente</h3><p>Volver a pedir es un toque. Sin cola que desanime, la segunda y la tercera ronda llegan solas.</p><p class="ex">Un grupo en la pista repite su ronda desde el celular sin decidir quién va a la barra.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><g class="a-std"><path d="M72 142h16v-60l-4-10v-30h-8v30l-4 10z" fill="url(#glass)" stroke="#9a9ca0" stroke-width="2"/><rect x="69" y="98" width="22" height="16" fill="#46484c"/></g><g class="a-prem"><path d="M70 146h20v-64l-5-12v-34h-10v34l-5 12z" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4" filter="url(#glow)"/><rect x="67" y="100" width="26" height="18" fill="#d4ff3a"/><g class="spark"><line x1="80" y1="36" x2="82" y2="18" stroke="#e8eee4" stroke-width="2"/><circle cx="82" cy="16" r="5" fill="#fff" filter="url(#glow)"/></g></g><g class="a-chip"><rect x="98" y="30" width="54" height="20" rx="10" fill="#d4ff3a"/><text x="125" y="44" text-anchor="middle" font-size="10" font-weight="700" fill="#0a0e04">UPGRADE</text></g></svg>
+      <div><h3>Ticket medio más alto</h3><p>Sugerencias en el momento justo: marca premium, botella para la mesa o extras.</p><p class="ex">Quien pide un gin tonic ve la versión premium; una mesa de seis, la botella con refrescos.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><path d="M24 54h78l34 26-34 26H24z" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4" filter="url(#glow)"/><circle cx="104" cy="80" r="6" fill="none" stroke="#deff80" stroke-width="2"/><path class="a-bolt" d="M64 60l-18 26h14l-8 20 24-30H62z" fill="#d4ff3a" filter="url(#glow)"/></svg>
+      <div><h3>Promociones a tu medida</h3><p>Si tu club lo quiere, pactamos contigo ofertas según la hora, el producto o la demanda, y llegan al celular del cliente al instante.</p><p class="ex">Si un producto no sale antes de la 01:00, se lanza una promo solo durante esa franja.</p></div>
+    </article>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-ops" aria-labelledby="t-ops" hidden>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="18" y="30" width="124" height="100" rx="14" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><path d="M40 108a40 40 0 0 1 80 0" fill="none" stroke="#2c2e28" stroke-width="10" stroke-linecap="round"/><path class="a-gauge" d="M40 108a40 40 0 0 1 80 0" fill="none" stroke="#d4ff3a" stroke-width="10" stroke-linecap="round" filter="url(#glow)"/><line class="a-needle" x1="80" y1="108" x2="80" y2="76" stroke="#f4f4f2" stroke-width="3.5" stroke-linecap="round"/><circle cx="80" cy="108" r="6" fill="#f4f4f2"/></svg>
+      <div><h3>Picos de demanda bajo control</h3><p>Un medidor de saturación calcula cada 30 segundos lo cargada que va cada barra. Si se pasa, el cliente ve el tiempo estimado antes de pedir y tú puedes pausarla.</p><p class="ex">Cuando termina el show y todos piden a la vez, la cola se ordena sola y nadie espera a ciegas.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="20" y="22" width="120" height="22" rx="8" fill="url(#glass)" stroke="url(#rim)" stroke-width="2" filter="url(#glow)"/><g class="a-leave" fill="none" stroke="#e8eee4" stroke-width="1.8" opacity=".5"><ellipse cx="40" cy="72" rx="14" ry="8"/><ellipse cx="66" cy="88" rx="14" ry="8"/><ellipse cx="96" cy="76" rx="14" ry="8"/><ellipse cx="120" cy="96" rx="14" ry="8"/><ellipse cx="52" cy="110" rx="14" ry="8"/></g><g class="a-walk"><ellipse cx="80" cy="60" rx="15" ry="8" fill="url(#glass)" stroke="#deff80" stroke-width="2" filter="url(#glow)"/><circle cx="80" cy="58" r="6" fill="none" stroke="#deff80" stroke-width="2"/><circle cx="80" cy="46" r="5" fill="#d4ff3a"/></g></svg>
+      <div><h3>Menos colas y aglomeraciones</h3><p>Menos gente de pie esperando en la barra y menos cruces por la pista: mejor circulación y más seguridad.</p><p class="ex">El cliente solo se levanta cuando su trago está listo: va, la recoge y vuelve.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="22" y="30" width="48" height="16" rx="6" fill="url(#glass)" stroke="url(#rim)" stroke-width="2" filter="url(#glow)"/><rect x="90" y="30" width="48" height="16" rx="6" fill="url(#glass)" stroke="url(#rim)" stroke-width="2" filter="url(#glow)"/><rect x="40" y="58" width="12" height="80" rx="6" fill="#26282a"/><rect x="108" y="58" width="12" height="80" rx="6" fill="#26282a"/><rect class="a-bal b1" x="40" y="58" width="12" height="80" rx="6" fill="#d4ff3a"/><rect class="a-bal b2" x="108" y="58" width="12" height="80" rx="6" fill="#d4ff3a"/><path d="M60 92c10-14 30-14 40 0" fill="none" stroke="#d4ff3a" stroke-width="2.4"/><path d="M94 86l6 6-8 3" fill="none" stroke="#d4ff3a" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div><h3>Tú repartes la carga entre barras</h3><p>Ves en directo cómo va cada barra y decides: pausar la que va desbordada o abrir otra. El cliente cambia de barra sin perder su pedido.</p><p class="ex">Si la principal va al límite, la pausas y los pedidos nuevos van a la terraza.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><path d="M34 24h74v104l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-4 3z" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><g fill="#50544c"><rect x="46" y="44" width="46" height="5" rx="2.5"/><rect x="46" y="58" width="36" height="5" rx="2.5"/><rect x="46" y="72" width="50" height="5" rx="2.5"/></g><rect x="46" y="92" width="44" height="14" rx="3" fill="none" stroke="#d4ff3a" stroke-width="2" transform="rotate(-8 68 99)"/><circle class="a-draw" cx="120" cy="34" r="16" fill="none" stroke="#d4ff3a" stroke-width="3.5" filter="url(#glow)"/><path class="a-draw d2" d="M112 34l6 6 10-11" fill="none" stroke="#d4ff3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>Cero errores de pedido y cobro</h3><p>Todo queda registrado: qué se pidió, quién lo pagó y en qué barra. Cada trago sale con su etiqueta impresa y se entrega escaneando el QR del cliente.</p><p class="ex">«¿Eran dos?», «¡ya te he pagado!»: con el pedido escrito y cobrado, esas conversaciones desaparecen.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="22" y="42" width="116" height="76" rx="14" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><rect x="22" y="58" width="116" height="12" fill="#2c2e28"/><rect x="36" y="88" width="34" height="8" rx="4" fill="#50544c"/><circle cx="114" cy="96" r="20" fill="#0a0b08" stroke="#2c2e28" stroke-width="2"/><circle class="a-draw" cx="114" cy="96" r="14" fill="none" stroke="#d4ff3a" stroke-width="3.5" filter="url(#glow)"/><path class="a-draw d2" d="M107 96l5 5 9-10" fill="none" stroke="#d4ff3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>Solo se cobra lo que se prepara</h3><p>Al pagar, el importe queda reservado. Se cobra cuando la barra empieza el pedido; si se cancela antes, se libera sin cobrar.</p><p class="ex">Nadie paga un trago que no llega y tu barra no tiene que hacer devoluciones.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><path d="M66 30h28v18l8 14v70a6 6 0 0 1-6 6H64a6 6 0 0 1-6-6V62l8-14z" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><clipPath id="cbot"><path d="M60 64h40v66H60z"/></clipPath><rect class="a-drain" x="58" y="64" width="44" height="74" fill="url(#liquid)" clip-path="url(#cbot)"/><circle class="a-ping" cx="122" cy="42" r="10" fill="none" stroke="#d4ff3a" stroke-width="2"/><circle cx="122" cy="42" r="10" fill="#d4ff3a"/><rect x="120.5" y="35" width="3" height="9" rx="1.5" fill="#0a0e04"/><circle cx="122" cy="48" r="1.8" fill="#0a0e04"/></svg>
+      <div><h3>Stock al día en cada barra</h3><p>La barra marca lo que se acaba y gestión recibe el aviso. Lo agotado desaparece de la carta de esa barra al momento.</p><p class="ex">Se termina el Grey Goose en la terraza: nadie lo pide ni lo paga, y tú sabes qué reponer.</p></div>
+    </article>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-data" aria-labelledby="t-data" hidden>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="16" y="34" width="128" height="92" rx="14" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><path class="a-draw" d="M30 108l14-10 14 4 14-18 14 6 14-22 14 8 14-26" fill="none" stroke="#d4ff3a" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/><circle cx="128" cy="50" r="5" fill="#fff"/></svg>
+      <div><h3>Un dashboard con toda tu noche</h3><p>Ventas por hora, por barra y por día, tragos más pedidos y el cierre de cada noche, en directo o del periodo que elijas.</p><p class="ex">Descubres que los jueves el gin premium se dispara desde la 01:30 y ajustas stock, personal y promos.</p><a class="link" href="#datos">Ver el dashboard</a></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><g fill="url(#glass)" stroke="#5f6066" stroke-width="2"><circle cx="46" cy="62" r="14"/><path d="M22 112a24 24 0 0 1 48 0z"/><circle cx="114" cy="62" r="14"/><path d="M90 112a24 24 0 0 1 48 0z"/></g><g class="a-vip"><circle cx="80" cy="56" r="17" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.6" filter="url(#glow)"/><path d="M52 120a28 28 0 0 1 56 0z" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.6" filter="url(#glow)"/><path d="M72 30l8-8 8 8" fill="none" stroke="#d4ff3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      <div><h3>Conoces a tus clientes</h3><p>Quiénes son tus mejores clientes, cuántas noches vienen, sus edades, a qué hora piden y dónde. Y el rendimiento de cada RRPP.</p><p class="ex">Ves que tus fijos piden sobre todo en mesa a partir de las 02:00 y preparas el servicio para ellos.</p><a class="link" href="#equipo">Ver el panel de RRPP</a></div>
+    </article>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-exp" aria-labelledby="t-exp" hidden>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><circle class="a-ping" cx="80" cy="96" r="20" fill="none" stroke="#d4ff3a" stroke-width="2"/><circle class="a-ping p2" cx="80" cy="96" r="20" fill="none" stroke="#d4ff3a" stroke-width="2"/><ellipse cx="80" cy="98" rx="22" ry="12" fill="url(#glass)" stroke="#deff80" stroke-width="2" filter="url(#glow)"/><circle cx="80" cy="95" r="9" fill="none" stroke="#deff80" stroke-width="2"/><rect x="36" y="26" width="88" height="26" rx="13" fill="#1a1c18" stroke="#e8eee4" stroke-opacity=".4"/><circle cx="52" cy="39" r="6" fill="#d4ff3a"/><rect x="64" y="36" width="48" height="6" rx="3" fill="#e8eee4" opacity=".8"/></svg>
+      <div><h3>Mejor experiencia de cliente</h3><p>Espera menos y además lo percibe así: solo deja a su grupo cuando su pedido está listo.</p><p class="ex">Recibe «Tu pedido está listo» en el celular, va a la barra, recoge y vuelve a la pista en un momento.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="30" y="30" width="100" height="100" rx="22" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4" filter="url(#glow)"/><g fill="none" stroke="#d4ff3a" stroke-width="4" stroke-linecap="round"><path class="a-wave w1" d="M84 66a20 20 0 0 1 0 28"/><path class="a-wave w2" d="M94 56a34 34 0 0 1 0 48"/><path class="a-wave w3" d="M104 46a48 48 0 0 1 0 68"/></g><circle cx="72" cy="80" r="6" fill="#d4ff3a"/></svg>
+      <div><h3>Imagen más tecnológica y moderna</h3><p>Pedir con un tap sobre la mesa convierte tu local en el club del que todo el mundo habla.</p><p class="ex">Etiquetas NFC con tu marca en las mesas VIP: el primer tap ya forma parte de la experiencia.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="50" y="16" width="60" height="128" rx="12" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4" filter="url(#glow)"/><text x="80" y="62" text-anchor="middle" font-size="26" font-weight="700" fill="#f4f4f2">23</text><text x="80" y="76" text-anchor="middle" font-size="7.5" fill="#96969c" letter-spacing=".08em">TRAGOS · OCT</text><g fill="#d4ff3a"><rect class="a-grow" x="60" y="100" width="8" height="28" rx="2"/><rect class="a-grow g2" x="72" y="92" width="8" height="36" rx="2"/><rect class="a-grow g3" x="84" y="106" width="8" height="22" rx="2"/><rect class="a-grow g4" x="96" y="88" width="8" height="40" rx="2"/></g></svg>
+      <div><h3>Tu club, en sus historias</h3><p>Cada mes, tus clientes reciben su resumen de noches y tragos listo para subir a Instagram, también en versión transparente para ponerlo encima de una foto.</p><p class="ex">Tus clientes presumen de su mes en tu club y sus amigos lo ven en sus historias.</p></div>
+    </article>
+    <article class="ben">
+      <svg class="ic" viewBox="0 0 160 160" aria-hidden="true"><rect x="48" y="14" width="64" height="132" rx="16" fill="url(#glass)" stroke="url(#rimw)" stroke-width="2.2" filter="url(#glow)"/><rect x="68" y="22" width="24" height="7" rx="3.5" fill="#000"/><text x="80" y="88" text-anchor="middle" font-size="22" font-weight="700" fill="#f4f4f2" letter-spacing="-1">bozu</text><circle cx="105" cy="86" r="3" fill="#d4ff3a"/><g class="a-drop"><path d="M80 104v18m-8-8 8 8 8-8" fill="none" stroke="#d4ff3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/></g></svg>
+      <div><h3>Su app, en el bolsillo</h3><p>La app de bozu llega muy pronto al App Store: el celular vibra cuando su trago está listo y entran con la misma cuenta que ya usan en la web.</p><p class="ex">Hasta entonces, tus clientes piden desde el navegador escaneando el QR o tocando la etiqueta de su mesa.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CALCULADORA ============ -->
+<section class="calc" id="calculadora">
+  <div class="calc-copy">
+    <h2 class="h-section"><span class="w">¿Cuánto se queda</span> <span class="g">en la cola cada mes?</span></h2>
+    <p class="lead">Mueve los valores con los datos de tu local. Calculamos lo que supondría que una parte de tus clientes pidiera solo una ronda más por noche.</p>
+    <p class="fine">Estimación orientativa con tus propios datos. No es una promesa de resultados.</p>
+    <p class="lead calc-sim">¿Quieres verlo con tu local? Responde 11 preguntas y mira tu noche simulada persona a persona, con tu barra de siempre y con bozu.</p>
+    <div class="ctas"><a class="pill pill-light" href="/simulador/">Simular una noche en mi discoteca <span class="arr" aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="calc-box">
+    <label class="range"><span>Clientes por noche <output id="o-cli">800</output></span><input type="range" id="r-cli" min="100" max="3000" step="50" value="800"></label>
+    <label class="range"><span>Precio promedio de un trago <output id="o-pre">S/ 40</output></span><input type="range" id="r-pre" min="10" max="80" step="5" value="35"></label>
+    <label class="range"><span>Clientes que pedirían una ronda más <output id="o-pct">30 %</output></span><input type="range" id="r-pct" min="5" max="80" step="5" value="30"></label>
+    <label class="range"><span>Noches abiertas al mes <output id="o-noc">8</output></span><input type="range" id="r-noc" min="2" max="30" step="1" value="8"></label>
+    <div class="calc-out" aria-live="polite">
+      <p>Ingresos extra al mes</p>
+      <p class="big" id="calcMonth">S/ 76,800</p>
+      <p class="year">≈ <b id="calcYear">S/ 921,600</b> al año</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOZU TAP ============ -->
+<section class="tap" id="tap">
+  <div class="tap-copy">
+    <p class="badge">Exclusivo mesas VIP</p>
+    <h2 class="h-section"><span class="w">bozu Tap.</span> <span class="g">Pedir es tocar la mesa.</span></h2>
+    <p class="lead">Una etiqueta NFC en cada mesa VIP. El cliente acerca el celular, la carta se abre ya asignada a su mesa, y pide y paga sin levantarse.</p>
+    <ul class="checks">
+      <li><b>Un tap y la carta se abre.</b> Sin buscar ni esperar al mozo.</li>
+      <li><b>El pedido sabe a qué mesa va.</b> Cada etiqueta está vinculada a su mesa.</li>
+      <li><b>Servicio directo en mesa.</b> El mozo lleva la ronda en cuanto está lista.</li>
+      <li><b>Con la marca de tu club.</b> Etiquetas personalizadas con tu logo.</li>
+    </ul>
+  </div>
+  <div class="tap-stage" aria-hidden="true">
+    <div class="ripples"><i></i><i></i><i></i></div>
+    <div class="tag3d" id="tag3d">
+      <div class="tag-edge"></div>
+      <div class="tag-face">
+        <span class="tag-logo">bozu<i></i></span>
+        <span class="tag-mesa">Mesa VIP 4</span>
+        <svg class="tag-waves" viewBox="0 0 200 200"><circle cx="70" cy="100" r="9" fill="#d4ff3a"/><g fill="none" stroke="#d4ff3a" stroke-width="7" stroke-linecap="round"><path class="a-wave w1" d="M92 72a40 40 0 0 1 0 56"/><path class="a-wave w2" d="M110 54a64 64 0 0 1 0 92"/><path class="a-wave w3" d="M128 36a88 88 0 0 1 0 128"/></g></svg>
+        <span class="tag-cta">Tap para pedir</span>
+      </div>
+    </div>
+    <div class="tag-floor"></div>
+  </div>
+</section>
+
+<!-- ============ DASHBOARD ============ -->
+<section class="data" id="datos">
+  <div class="data-copy">
+    <h2 class="h-section"><span class="w">Tu noche,</span> <span class="g">en tiempo real.</span></h2>
+    <p class="lead">Un panel con todo lo que pasa en tu discoteca: ventas, pedidos, saturación de cada barra, stock, clientes y equipo RRPP. En directo durante la noche y con el cierre de cada noche al terminar.</p>
+  </div>
+  <div class="dash" id="dash" aria-label="Ejemplo del dashboard de bozu con datos ilustrativos">
+    <div class="d-top"><b>Esta noche</b><span class="live"><i></i>En directo</span></div>
+    <div class="d-tabs" aria-hidden="true"><span class="on">En directo</span><span>Dashboard</span><span>Clientes</span><span>Equipo RRPP</span><span>Carta</span></div>
+    <div class="kpis">
+      <div class="kpi"><span>Ventas</span><b class="lime" data-count="49920" data-prefix="S/ " data-suffix="">S/ 0</b></div>
+      <div class="kpi"><span>Pedidos</span><b data-count="1136">0</b></div>
+      <div class="kpi"><span>Ticket medio</span><b data-count="73.6" data-dec="1" data-prefix="S/ " data-suffix="">S/ 0</b></div>
+      <div class="kpi"><span>Espera media</span><b data-count="4" data-suffix=" min">0 min</b></div>
+    </div>
+    <div class="d-grid">
+      <div class="d-card chart">
+        <span class="d-lab">Ventas por hora</span>
+        <div class="bars">
+          <div class="bar" style="--h:.25"><i></i><em>23h</em></div>
+          <div class="bar" style="--h:.45"><i></i><em>00h</em></div>
+          <div class="bar" style="--h:.8"><i></i><em>01h</em></div>
+          <div class="bar peak" style="--h:1"><i></i><em>02h</em></div>
+          <div class="bar" style="--h:.7"><i></i><em>03h</em></div>
+          <div class="bar" style="--h:.4"><i></i><em>04h</em></div>
+          <div class="bar" style="--h:.2"><i></i><em>05h</em></div>
+        </div>
+      </div>
+      <div class="d-card">
+        <span class="d-lab">Saturación por barra</span>
+        <div class="load hot"><span>Principal <em>86 % · espera 9 min</em></span><div><i style="--w:.86"></i></div></div>
+        <div class="load"><span>Terraza <em>54 %</em></span><div><i style="--w:.54"></i></div></div>
+        <div class="load off"><span>VIP <em>En pausa</em></span><div><i style="--w:.2"></i></div></div>
+        <p class="d-alert"><i></i>Terraza: Grey Goose sin stock</p>
+      </div>
+      <div class="d-card feed">
+        <span class="d-lab">Últimos pedidos</span>
+        <ul id="feed"></ul>
+      </div>
+    </div>
+    <p class="d-note">Datos ilustrativos</p>
+  </div>
+</section>
+
+<!-- ============ VÍDEO ============ -->
+<section class="video" id="video">
+  <h2 class="h-section"><span class="w">bozu en 48 segundos.</span></h2>
+  <div class="video-frame">
+    <video controls preload="none" playsinline poster="/assets/poster.jpg">
+      <source src="/assets/bozu-presentacion.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS FRECUENTES ============ -->
+<section class="faq" id="faq">
+  <div class="faq-head">
+    <h2 class="h-section"><span class="w">Preguntas</span> <span class="g">frecuentes.</span></h2>
+    <p class="lead">Lo que más nos preguntan los dueños de discotecas. ¿Tienes otra duda? Pregúntale al asistente o escríbenos.</p>
+    <div class="ctas"><button class="pill pill-light" type="button" data-open-chat>Pregunta al asistente</button><a class="pill pill-ghost js-wa" href="#">WhatsApp</a></div>
+  </div>
+  <div class="faq-list">
+    <details><summary>¿Tus clientes tienen que descargarse una app?</summary><p>No. Pueden pedir desde el navegador escaneando el QR de su mesa o tocando la etiqueta NFC en las mesas VIP. Además, la app de bozu llega muy pronto al App Store para quien prefiera tenerla en el celular.</p></details>
+    <details><summary>¿Qué necesito en la barra?</summary><p>Una tablet o iPad con el panel de barra y, si quieres etiquetas por trago, una impresora térmica de etiquetas. En la demo revisamos tu local, lo configuramos todo y formamos a tu equipo.</p></details>
+    <details><summary>¿Cuándo se cobra al cliente?</summary><p>Al pagar, el importe queda reservado. Se cobra cuando la barra empieza a preparar el pedido; si se cancela antes, se libera sin cobrar.</p></details>
+    <details><summary>¿Qué pasa si una barra se satura?</summary><p>El medidor de saturación calcula cada 30 segundos cómo va cada barra. Desde el 85 % el cliente ve el tiempo estimado antes de pedir, y tú decides si pausar esa barra para que los pedidos nuevos vayan a otra.</p></details>
+    <details><summary>¿Cómo funcionan las listas de RRPP y la puerta?</summary><p>Tus RRPP crean sus listas en la app e invitan por @usuario. Cada invitado recibe una entrada con QR que la puerta escanea con un celular, comprobando la edad mínima. Los RRPP fichan con una credencial que cambia cada 15 segundos, y si la lista incluye consumición, el trago se carga al ingresar.</p></details>
+    <details><summary>¿Venden entradas?</summary><p>No. bozu gestiona las listas de invitados de tus RRPP y el acceso por la puerta, pero no vende entradas.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>La demo es gratis y no hay coste de puesta en marcha: mapeo del local, configuración, etiquetas NFC y QR, alta del equipo y acompañamiento la primera noche. Las condiciones te las contamos en la demo, según tu local.</p></details>
+    <details><summary>¿Qué pasa con los datos de mis clientes?</summary><p>Tu panel muestra el nombre, el @usuario y la edad de tus clientes, con sus pedidos, gasto, noches y entradas en listas. <b>No tienes acceso a su correo ni a su teléfono:</b> si quieres enviarles una oferta, se la hacemos llegar nosotros, solo a quienes han aceptado recibir ofertas de sus discotecas favoritas. Los datos se guardan protegidos, firmamos contigo un contrato de encargo del tratamiento y tus clientes pueden borrar su cuenta desde su perfil.</p></details>
+  </div>
+</section>
+
+<!-- ============ DEMO GRATIS ============ -->
+<section class="demo" id="demo">
+  <div class="curtains soft" aria-hidden="true"></div>
+  <div class="demo-copy">
+    <h2 class="h-section"><span class="w">La demo es gratis.</span> <span class="g">Todo incluido.</span></h2>
+    <p class="lead">Hacemos el mapeo de tu local, la instalación y la formación de tu equipo sin ningún coste. Queremos que tus clientes descubran bozu, descarguen la app y lo conviertan en su forma de pedir cada noche.</p>
+    <p class="punch">Tú pones la noche. Nosotros, todo lo demás.</p>
+    <div class="ctas">
+      <a class="pill pill-light js-agenda" href="#">Agenda una demo <span class="arr" aria-hidden="true">↗</span></a>
+      <a class="pill pill-ghost js-wa" href="#">Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+  <div class="demo-card">
+    <p class="dc-lab">Demo gratuita</p>
+    <p class="zero">S/ 0</p>
+    <p class="dc-sub">Sin coste de puesta en marcha</p>
+    <ol class="dc-list">
+      <li>Mapeo del local: barras, mesas y flujos</li>
+      <li>Configuración de carta, precios y barras</li>
+      <li>Instalación de etiquetas NFC y QR</li>
+      <li>Alta de tu equipo de RRPP y de la puerta</li>
+      <li>Formación de tu equipo</li>
+      <li>Acompañamiento en la primera noche</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-intro">
+      <p class="foot-h">Tu próxima noche, con bozu</p>
+      <p class="foot-lead">Te enseñamos bozu en tu local, con tu carta y tus barras. La demo es gratis.</p>
+      <div class="foot-btns">
+        <a class="pill pill-light js-agenda" href="#demo">Agenda una demo <span class="arr" aria-hidden="true">↗</span></a>
+        <button class="pill pill-ghost" type="button" data-open-chat>Pregunta al asistente</button>
+      </div>
+      <p class="foot-soon"><i></i>Muy pronto en el App Store</p>
+    </div>
+    <nav class="foot-col" aria-label="Producto">
+      <p class="foot-h">Producto</p>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#rrpp">RRPP, listas y puerta</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#tap">bozu Tap</a>
+      <a href="#datos">Dashboard</a>
+    </nav>
+    <nav class="foot-col" aria-label="Ayuda">
+      <p class="foot-h">Ayuda</p>
+      <a href="#faq">Preguntas frecuentes</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="/simulador/">Simular una noche en mi discoteca</a>
+      <a href="#video">Vídeo</a>
+      <a href="#demo">Demo gratis</a>
+    </nav>
+    <nav class="foot-col" aria-label="Legal">
+      <p class="foot-h">Legal</p>
+      <a href="/aviso-legal">Aviso legal</a>
+      <a href="/privacidad">Privacidad</a>
+      <a href="https://bozu.app/pe/privacidad" target="_blank" rel="noopener">Privacidad de la app</a>
+      <a href="https://bozu.app/pe/condiciones" target="_blank" rel="noopener">Términos de la app</a>
+      <a href="https://bozu.app/pe/libro-de-reclamaciones" target="_blank" rel="noopener">Libro de reclamaciones</a>
+      <a href="https://bozu.es/" hreflang="es-ES">bozu en España</a>
+    </nav>
+  </div>
+  <div class="foot-mid">
+    <div class="foot-reach">
+      <p class="foot-h">Contacto</p>
+      <a class="js-mail-text" href="#">we@bozu.es</a>
+      <a class="js-wa" href="#">+34 623 55 29 33</a>
+    </div>
+    <div class="foot-icons">
+      <a class="foot-ic js-mail" href="#" aria-label="Escríbenos un correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="foot-ic js-wa" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.2A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.4.5c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.5-.5c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.3.3.5v.5c0 .3-.1.6-.4.8-.6.4-1.4.5-2.1.3-2.3-.7-4.2-2.6-4.9-4.9-.2-.7-.1-1.5.3-2.1z" fill="currentColor"/></svg></a>
+      <a class="foot-ic js-agenda" href="#demo" aria-label="Agenda una demo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/></svg></a>
+      <button class="foot-ic" type="button" data-open-chat aria-label="Pregunta al asistente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 3.5V17H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8.5" cy="11" r="1.1" fill="currentColor"/><circle cx="12" cy="11" r="1.1" fill="currentColor"/><circle cx="15.5" cy="11" r="1.1" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+  <p class="foot-word" aria-label="Menos barra, más tragos."><span>Menos barra,</span> <span class="lime">más tragos.</span></p>
+  <div class="foot-bottom">
+    <span>© 2026 bozu</span>
+    <span>Bebe con moderación. Solo mayores de 18 años.</span>
+  </div>
+</footer>
+
+<!-- ============ ASISTENTE ============ -->
+<div class="mbar" id="mbar" aria-hidden="true">
+  <a class="pill pill-light js-agenda" href="#demo" tabindex="-1">Agenda una demo <span class="arr" aria-hidden="true">↗</span></a>
+  <button class="mbar-chat" type="button" data-open-chat tabindex="-1" aria-label="Pregunta al asistente"><span class="fab-dot"></span>Pregunta</button>
+</div>
+<button class="chat-fab" id="chatFab" type="button" data-open-chat aria-controls="chat" aria-expanded="false"><span class="fab-dot"></span><span>¿Dudas? Pregunta</span></button>
+<section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-h">
+    <span class="chat-av" aria-hidden="true">b<i></i></span>
+    <div><b id="chatTitle">Asistente de bozu</b><small>Con IA · puede equivocarse</small></div>
+    <button class="chat-reset" type="button" id="chatReset" aria-label="Empezar de nuevo" title="Empezar de nuevo">↺</button>
+    <button class="chat-x" type="button" id="chatClose" aria-label="Cerrar el asistente">✕</button>
+  </header>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chat-sug" id="chatSug"></div>
+  <form class="chat-f" id="chatForm">
+    <textarea id="chatIn" rows="1" maxlength="800" placeholder="Escribe tu pregunta…" aria-label="Tu pregunta"></textarea>
+    <button type="submit" id="chatSend" aria-label="Enviar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </form>
+  <p class="chat-legal">No compartas datos personales (<a href="/privacidad">privacidad</a>). Para cerrar algo concreto, <a class="js-agenda" href="#demo">agenda una demo</a>.</p>
+</section>
+
+<script src="/assets/app-ui/drink.js" defer></script>
+<script src="/assets/app-ui/glass.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
