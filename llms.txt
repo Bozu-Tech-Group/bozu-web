@@ -1,0 +1,14 @@
+# bozu
+
+> bozu es una app para discotecas, salas y eventos: los clientes piden y pagan sus copas desde el móvil (desde la mesa o la pista) y las recogen en la barra con un QR, sin hacer cola. Para el local incluye pedidos a barra con etiquetas impresas, gestión de RRPP y listas de invitados, control de acceso en la puerta con QR y un dashboard de ventas en directo. Empresa: Bozu Tech Group S.L. (España).
+
+## Para negocios
+- [bozu.es](https://bozu.es/): qué es bozu, cómo funciona, preguntas frecuentes y demo gratuita para discotecas.
+- [Simulador de facturación](https://bozu.es/simulador/): simula una noche de tu discoteca con y sin bozu.
+
+## Para clientes
+- [Descargar bozu](https://get.bozu.app/): la app para pedir copas sin colas y reservar tu @usuario.
+- [bozu.app](https://bozu.app/): la app web.
+
+## Contacto
+- we@bozu.es · WhatsApp +34 623 55 29 33
